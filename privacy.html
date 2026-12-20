@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TepNitean Studio</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: #080c14;
+      color: #e2e8f0;
+      line-height: 1.7;
+      margin: 0;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    a { color: #fbbf24; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .top { margin-bottom: 28px; display: flex; justify-content: space-between; align-items: center; }
+    h1 { color: #fef3c7; font-size: 2rem; margin-bottom: 6px; }
+    h2 { color: #fcd34d; font-size: 1.2rem; margin-top: 28px; margin-bottom: 8px; }
+    p, li { color: #cbd5e1; font-size: 0.97rem; }
+    ul { padding-left: 22px; }
+    .meta { color: #94a3b8; font-size: 0.9rem; margin-bottom: 24px; }
+    .card {
+      background: #111927;
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 14px;
+      padding: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a href="index.html">&larr; Back to TepNitean Studio</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 20, 2026 &nbsp;|&nbsp; Application: TepNitean Studio</div>
+
+      <p>
+        TepNitean Studio respects your privacy. This Privacy Policy explains how our desktop
+        application accesses, stores, uses, and protects information when you connect your TikTok
+        account through TikTok Login Kit and the Content Posting API.
+      </p>
+
+      <h2>1. Information We Access</h2>
+      <p>Only when you explicitly authorize TepNitean Studio via TikTok OAuth 2.0 (PKCE), we request the following permissions:</p>
+      <ul>
+        <li><strong>Basic Profile Info (<code>user.info.basic</code>):</strong> Your TikTok Open ID, display name, and avatar so the application can confirm which creator account is connected.</li>
+        <li><strong>Video Upload &amp; Drafts (<code>video.upload</code>):</strong> Permission to upload videos you select directly to your TikTok inbox drafts.</li>
+        <li><strong>Content Publishing (<code>video.publish</code>):</strong> Permission to publish videos you select to your TikTok account according to the caption, privacy level, and interaction settings you choose inside the application.</li>
+      </ul>
+      <p>We never ask for or store your TikTok password.</p>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>Authenticate your connected creator account inside your local TepNitean Studio desktop interface.</li>
+        <li>Query creator posting capabilities (such as privacy level options and maximum video duration) before publishing.</li>
+        <li>Upload and/or publish the specific videos and captions you authorize.</li>
+        <li>Prevent duplicate uploads and avoid posting a video to the wrong connected account.</li>
+      </ul>
+
+      <h2>3. Local Storage &amp; Security</h2>
+      <p>
+        TepNitean Studio runs locally on your personal Windows computer. We do <strong>not</strong>
+        operate a cloud database that collects or stores your TikTok tokens or videos. Your OAuth
+        access token and refresh token are stored only on your local device and encrypted using
+        operating-system encryption (Windows DPAPI) with restricted file permissions.
+      </p>
+
+      <h2>4. Data Sharing &amp; Third Parties</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, trade, or share your TikTok account data, tokens,
+        or video content with any advertisers, data brokers, or third parties. Data is transmitted
+        directly between your local machine and official TikTok API endpoints
+        (<code>open.tiktokapis.com</code>) over HTTPS.
+      </p>
+
+      <h2>5. Data Retention &amp; Revocation / Deletion</h2>
+      <p>You remain in full control of your data and may disconnect at any time:</p>
+      <ul>
+        <li><strong>Revoke on TikTok:</strong> Open the TikTok app &rarr; <em>Settings and privacy</em> &rarr; <em>Security &amp; permissions</em> &rarr; <em>Manage app permissions</em> &rarr; remove <strong>TepNitean Studio</strong>.</li>
+        <li><strong>Delete Locally:</strong> Remove your local account configuration file (<code>.social_accounts.json</code>) from your TepNitean Studio folder to immediately erase all stored tokens and account metadata.</li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        TepNitean Studio is intended for adult content creators and is not directed to individuals
+        under the age of 13 (or the minimum age required to hold a TikTok creator account in your region).
+      </p>
+
+      <h2>7. Contact &amp; Updates</h2>
+      <p>
+        We may update this Privacy Policy as platform APIs evolve; updates will be posted on this
+        page with a revised effective date. If you have questions or privacy requests, please contact:
+        <a href="mailto:tepniteankh@gmail.com">tepniteankh@gmail.com</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

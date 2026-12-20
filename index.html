@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TepNitean Studio — Creator Video Publishing Tool</title>
+  <style>
+    :root {
+      --bg: #080c14;
+      --card: #111927;
+      --border: rgba(245, 158, 11, 0.22);
+      --gold: #f59e0b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, #172033 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 28px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+      transition: color 0.15s;
+    }
+    nav a:hover { color: var(--gold); }
+    main {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+      flex: 1;
+    }
+    .hero {
+      text-align: center;
+      padding: 44px 20px 48px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid var(--border);
+      color: #fcd34d;
+      font-size: 0.85rem;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+    h1 span { color: var(--gold); }
+    .lead {
+      max-width: 680px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-top: 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .card h3 {
+      color: #fde68a;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 36px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--border);
+      color: #fef3c7;
+      background: rgba(245, 158, 11, 0.14);
+    }
+    .btn.primary {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #0b0f19;
+      border-color: #fbbf24;
+    }
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer a { color: #cbd5e1; text-decoration: none; margin: 0 10px; }
+    footer a:hover { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="app_icon_512.png" alt="TepNitean Studio Logo" />
+      <span>TepNitean Studio</span>
+    </a>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="badge">Desktop Creator Publishing Suite</div>
+      <h1>Publish Original Short Dramas to <span>TikTok</span> Safely</h1>
+      <p class="lead">
+        TepNitean Studio is a local desktop video workflow and publishing application created for
+        independent drama localization studios. Creators connect their own TikTok accounts using
+        the official TikTok Login Kit and Content Posting API to upload drafts or publish localized
+        short-form episodes with full creator control.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="privacy.html">Read Privacy Policy</a>
+        <a class="btn" href="terms.html">Terms of Service</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Official TikTok Login Kit</h3>
+        <p>
+          Uses OAuth 2.0 with PKCE so creators sign in directly through TikTok without ever sharing
+          passwords with TepNitean Studio.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Creator-Controlled Publishing</h3>
+        <p>
+          Supports both Inbox Draft uploads and Direct Post with explicit caption review, privacy
+          level selection, and comment/duet/stitch controls.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Local-Only Encrypted Storage</h3>
+        <p>
+          OAuth tokens stay strictly on the creator's own Windows computer, encrypted using Windows
+          DPAPI. No videos or tokens are sold or shared with third parties.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      &copy; 2026 TepNitean Studio &nbsp;|&nbsp;
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      &nbsp;|&nbsp; Contact: <a href="mailto:tepniteankh@gmail.com">tepniteankh@gmail.com</a>
+    </p>
+  </footer>
+</body>
+</html>
